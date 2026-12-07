@@ -1,0 +1,9 @@
+# Python Mini Projects
+
+My hands-on journey learning Python, one small project at a time.
+
+## Projects
+1. JSON to CSV converter
+2. Random password generator
+3. Number guessing game
+4. Rock paper scissors
