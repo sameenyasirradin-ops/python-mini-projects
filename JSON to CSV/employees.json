@@ -1,0 +1,5 @@
+[
+  {"name": "Rahim", "department": "Finance", "salary": 50000},
+  {"name": "Karim", "department": "HR", "salary": 45000},
+  {"name": "Nadia", "department": "IT", "salary": 60000}
+]
