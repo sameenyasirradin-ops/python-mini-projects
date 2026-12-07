@@ -1,0 +1,1 @@
+I learnt how to handle "Random"
